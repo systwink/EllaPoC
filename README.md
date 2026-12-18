@@ -1,7 +1,7 @@
 # EllaPoC
 a rootkit framework for Windows 10/11
 
-“supports” on win 10-11 all builds 
+supports on win 10-11 all builds 
 supports x64 only 
 
 *tested versions
@@ -11,7 +11,7 @@ supports x64 only
 
 - PopKernEL must be installed in \ProgramFiles\Ella 
 
-pte editor is messed up 
+pte editor/phys r/w is messed up 
 
 popkernel is usermode client
 ella is driver 
@@ -22,4 +22,4 @@ use only on systems ur authorized to do so
  
 how to remove? 
 
-- soft disable the driver in PopKernEL (Protection->Disable Soft-Protectio, then delete the reg key and .sys file(in system32/drivers
+- soft disable the driver in PopKernEL (Protection->Disable Soft-Protection, then delete the reg key and .sys file(in system32/drivers
